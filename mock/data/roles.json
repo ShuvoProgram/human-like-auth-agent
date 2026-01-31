@@ -1,0 +1,144 @@
+[
+  {
+    "id": "role_admin",
+    "name": "System Administrator",
+    "description": "Full system access with all permissions",
+    "permissionIds": [
+      "perm_inventory_view",
+      "perm_inventory_create",
+      "perm_inventory_update",
+      "perm_inventory_delete",
+      "perm_stock_receive",
+      "perm_stock_issue",
+      "perm_stock_transfer",
+      "perm_stock_adjust",
+      "perm_stock_approve",
+      "perm_purchase_order_view",
+      "perm_purchase_order_create",
+      "perm_purchase_order_update",
+      "perm_purchase_order_approve",
+      "perm_purchase_order_cancel",
+      "perm_user_view",
+      "perm_user_create",
+      "perm_user_update",
+      "perm_user_delete",
+      "perm_role_view",
+      "perm_role_manage",
+      "perm_report_view",
+      "perm_report_export",
+      "perm_vendor_view",
+      "perm_vendor_manage",
+      "perm_warehouse_view",
+      "perm_warehouse_manage",
+      "perm_audit_view"
+    ],
+    "isSystemRole": true,
+    "createdAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "role_inventory_manager",
+    "name": "Inventory Manager",
+    "description": "Manages inventory, stock operations, and oversees warehouse activities",
+    "permissionIds": [
+      "perm_inventory_view",
+      "perm_inventory_create",
+      "perm_inventory_update",
+      "perm_stock_receive",
+      "perm_stock_issue",
+      "perm_stock_transfer",
+      "perm_stock_adjust",
+      "perm_stock_approve",
+      "perm_purchase_order_view",
+      "perm_report_view",
+      "perm_report_export",
+      "perm_vendor_view",
+      "perm_warehouse_view",
+      "perm_warehouse_manage"
+    ],
+    "isSystemRole": false,
+    "createdAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "role_warehouse_staff",
+    "name": "Warehouse Staff",
+    "description": "Handles day-to-day warehouse operations including receiving, issuing, and transferring stock",
+    "permissionIds": [
+      "perm_inventory_view",
+      "perm_stock_receive",
+      "perm_stock_issue",
+      "perm_stock_transfer",
+      "perm_purchase_order_view",
+      "perm_warehouse_view"
+    ],
+    "isSystemRole": false,
+    "createdAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "role_purchase_officer",
+    "name": "Purchase Officer",
+    "description": "Creates and manages purchase orders, coordinates with vendors",
+    "permissionIds": [
+      "perm_inventory_view",
+      "perm_purchase_order_view",
+      "perm_purchase_order_create",
+      "perm_purchase_order_update",
+      "perm_vendor_view",
+      "perm_vendor_manage",
+      "perm_report_view"
+    ],
+    "isSystemRole": false,
+    "createdAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "role_accountant",
+    "name": "Accountant",
+    "description": "Financial oversight, approves purchase orders, views reports and audit logs",
+    "permissionIds": [
+      "perm_inventory_view",
+      "perm_purchase_order_view",
+      "perm_purchase_order_approve",
+      "perm_report_view",
+      "perm_report_export",
+      "perm_vendor_view",
+      "perm_warehouse_view",
+      "perm_audit_view"
+    ],
+    "isSystemRole": false,
+    "createdAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "role_viewer",
+    "name": "Viewer",
+    "description": "Read-only access to view inventory, purchase orders, and reports",
+    "permissionIds": [
+      "perm_inventory_view",
+      "perm_purchase_order_view",
+      "perm_report_view",
+      "perm_vendor_view",
+      "perm_warehouse_view"
+    ],
+    "isSystemRole": false,
+    "createdAt": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": "role_supervisor",
+    "name": "Supervisor",
+    "description": "Supervisory role with approval authority for stock operations and purchase orders",
+    "permissionIds": [
+      "perm_inventory_view",
+      "perm_inventory_update",
+      "perm_stock_receive",
+      "perm_stock_issue",
+      "perm_stock_transfer",
+      "perm_stock_approve",
+      "perm_purchase_order_view",
+      "perm_purchase_order_approve",
+      "perm_report_view",
+      "perm_report_export",
+      "perm_vendor_view",
+      "perm_warehouse_view"
+    ],
+    "isSystemRole": false,
+    "createdAt": "2024-01-15T00:00:00Z"
+  }
+]

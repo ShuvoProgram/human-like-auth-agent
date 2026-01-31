@@ -1,0 +1,9 @@
+{
+  "name": "Human-Like Auth Agent",
+  "description": "An intelligent, human-like agent that guides non-tech users through authentication processes with proactive assistance, vision-based gender detection, and location awareness.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation",
+    "microphone"
+  ]
+}

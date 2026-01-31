@@ -1,0 +1,191 @@
+[
+  {
+    "id": "perm_inventory_view",
+    "name": "View Inventory",
+    "resource": "inventory",
+    "action": "view",
+    "description": "View inventory levels and product information"
+  },
+  {
+    "id": "perm_inventory_create",
+    "name": "Create Inventory",
+    "resource": "inventory",
+    "action": "create",
+    "description": "Add new products to inventory"
+  },
+  {
+    "id": "perm_inventory_update",
+    "name": "Update Inventory",
+    "resource": "inventory",
+    "action": "update",
+    "description": "Modify product and inventory information"
+  },
+  {
+    "id": "perm_inventory_delete",
+    "name": "Delete Inventory",
+    "resource": "inventory",
+    "action": "delete",
+    "description": "Remove products from inventory"
+  },
+  {
+    "id": "perm_stock_receive",
+    "name": "Receive Stock",
+    "resource": "stock",
+    "action": "receive",
+    "description": "Record stock receipts from suppliers"
+  },
+  {
+    "id": "perm_stock_issue",
+    "name": "Issue Stock",
+    "resource": "stock",
+    "action": "issue",
+    "description": "Issue stock to departments or projects"
+  },
+  {
+    "id": "perm_stock_transfer",
+    "name": "Transfer Stock",
+    "resource": "stock",
+    "action": "transfer",
+    "description": "Transfer stock between warehouses"
+  },
+  {
+    "id": "perm_stock_adjust",
+    "name": "Adjust Stock",
+    "resource": "stock",
+    "action": "adjust",
+    "description": "Make stock adjustments and corrections"
+  },
+  {
+    "id": "perm_stock_approve",
+    "name": "Approve Stock Operations",
+    "resource": "stock",
+    "action": "approve",
+    "description": "Approve stock operations requiring authorization"
+  },
+  {
+    "id": "perm_purchase_order_view",
+    "name": "View Purchase Orders",
+    "resource": "purchase_order",
+    "action": "view",
+    "description": "View purchase orders and their details"
+  },
+  {
+    "id": "perm_purchase_order_create",
+    "name": "Create Purchase Orders",
+    "resource": "purchase_order",
+    "action": "create",
+    "description": "Create new purchase orders"
+  },
+  {
+    "id": "perm_purchase_order_update",
+    "name": "Update Purchase Orders",
+    "resource": "purchase_order",
+    "action": "update",
+    "description": "Modify purchase order details"
+  },
+  {
+    "id": "perm_purchase_order_approve",
+    "name": "Approve Purchase Orders",
+    "resource": "purchase_order",
+    "action": "approve",
+    "description": "Approve purchase orders for processing"
+  },
+  {
+    "id": "perm_purchase_order_cancel",
+    "name": "Cancel Purchase Orders",
+    "resource": "purchase_order",
+    "action": "cancel",
+    "description": "Cancel purchase orders"
+  },
+  {
+    "id": "perm_user_view",
+    "name": "View Users",
+    "resource": "user",
+    "action": "view",
+    "description": "View user profiles and information"
+  },
+  {
+    "id": "perm_user_create",
+    "name": "Create Users",
+    "resource": "user",
+    "action": "create",
+    "description": "Create new user accounts"
+  },
+  {
+    "id": "perm_user_update",
+    "name": "Update Users",
+    "resource": "user",
+    "action": "update",
+    "description": "Modify user information and settings"
+  },
+  {
+    "id": "perm_user_delete",
+    "name": "Delete Users",
+    "resource": "user",
+    "action": "delete",
+    "description": "Deactivate or delete user accounts"
+  },
+  {
+    "id": "perm_role_view",
+    "name": "View Roles",
+    "resource": "role",
+    "action": "view",
+    "description": "View roles and their permissions"
+  },
+  {
+    "id": "perm_role_manage",
+    "name": "Manage Roles",
+    "resource": "role",
+    "action": "manage",
+    "description": "Create, update, and delete roles"
+  },
+  {
+    "id": "perm_report_view",
+    "name": "View Reports",
+    "resource": "report",
+    "action": "view",
+    "description": "Access inventory and purchase reports"
+  },
+  {
+    "id": "perm_report_export",
+    "name": "Export Reports",
+    "resource": "report",
+    "action": "export",
+    "description": "Export reports to various formats"
+  },
+  {
+    "id": "perm_vendor_view",
+    "name": "View Vendors",
+    "resource": "vendor",
+    "action": "view",
+    "description": "View vendor information"
+  },
+  {
+    "id": "perm_vendor_manage",
+    "name": "Manage Vendors",
+    "resource": "vendor",
+    "action": "manage",
+    "description": "Create, update, and manage vendor records"
+  },
+  {
+    "id": "perm_warehouse_view",
+    "name": "View Warehouses",
+    "resource": "warehouse",
+    "action": "view",
+    "description": "View warehouse information"
+  },
+  {
+    "id": "perm_warehouse_manage",
+    "name": "Manage Warehouses",
+    "resource": "warehouse",
+    "action": "manage",
+    "description": "Create and manage warehouse locations"
+  },
+  {
+    "id": "perm_audit_view",
+    "name": "View Audit Logs",
+    "resource": "audit",
+    "action": "view",
+    "description": "View system audit logs and activity history"
+  }
+]
